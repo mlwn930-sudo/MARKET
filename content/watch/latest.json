@@ -1,248 +1,266 @@
 {
-  "builtAt": "2026-12-04T08:59:26.862Z",
+  "builtAt": "2026-12-04T18:40:22.352Z",
   "universe": 123,
   "priced": 123,
   "counts": {
-    "move": 4,
+    "move": 3,
     "opportunity": 2,
-    "range": 15,
+    "range": 17,
     "event": 0,
-    "story": 5
+    "story": 6
   },
   "findings": [
     {
-      "kind": "move",
-      "ticker": "PANW",
-      "headline": "PANW זזה למעלה הרבה מעבר לרגיל שלה",
-      "detail": "14.17% ביום — פי 3.4 מסטיית התקן היומית שלה ברבעון האחרון",
-      "weight": 3.427346350850443,
-      "href": "/company/PANW",
-      "at": "2026-12-04T08:59:26.862Z"
-    },
-    {
-      "kind": "move",
-      "ticker": "NXPI",
-      "headline": "NXPI זזה למעלה הרבה מעבר לרגיל שלה",
-      "detail": "8.85% ביום — פי 2.8 מסטיית התקן היומית שלה ברבעון האחרון",
-      "weight": 2.7854376246476567,
-      "href": "/company/NXPI",
-      "at": "2026-12-04T08:59:26.862Z"
-    },
-    {
       "kind": "opportunity",
       "ticker": "MSFT",
-      "headline": "MSFT עוברת 9 מתוך 10 המבחנים, ובשפל של רבעון",
-      "detail": "הסגירה 467.11 היא הנמוכה ביותר ברבעון, על חברה שעוברת 9 מתוך 10 המבחנים",
-      "weight": 2.6,
+      "headline": "MSFT עוברת 9 מתוך 10 המבחנים, וירדה חזק",
+      "detail": "-4.00% ביום — פי 2.2 מסטיית התקן הרבעונית שלה, על חברה שעוברת רוב המבחנים שניתן היה לחשב",
+      "weight": 2.8231976297120465,
       "href": "/company/MSFT",
-      "at": "2026-12-04T08:59:26.862Z"
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "opportunity",
-      "ticker": "ADBE",
-      "headline": "ADBE עוברת 9 מתוך 10 המבחנים, ובשפל של רבעון",
-      "detail": "הסגירה 217.81 היא הנמוכה ביותר ברבעון, על חברה שעוברת 9 מתוך 10 המבחנים",
-      "weight": 2.6,
-      "href": "/company/ADBE",
-      "at": "2026-12-04T08:59:26.862Z"
+      "ticker": "AVGO",
+      "headline": "AVGO עוברת 8 מתוך 10 המבחנים, וירדה חזק",
+      "detail": "-7.59% ביום — פי 2.1 מסטיית התקן הרבעונית שלה, על חברה שעוברת רוב המבחנים שניתן היה לחשב",
+      "weight": 2.8115319954016584,
+      "href": "/company/AVGO",
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "move",
-      "ticker": "ABT",
-      "headline": "ABT זזה למטה הרבה מעבר לרגיל שלה",
-      "detail": "-3.74% ביום — פי 2.3 מסטיית התקן היומית שלה ברבעון האחרון",
-      "weight": 2.2730446083173477,
-      "href": "/company/ABT",
-      "at": "2026-12-04T08:59:26.862Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "BMY",
-      "headline": "Bristol Myers' Next Blood Thinner Could Challenge Eliquis. Should You Buy the Stock Before Its 2027 Results?",
-      "detail": "בריסטול מאיירס סקוויב מתמודדת עם אובדן פטנטים קרב על תרופות הדגל שלה, Opdivo ו-Eliquis, המייצרות למעלה מחצית מסך ההכנסות שעמדו על 13.1 מיליארד דולר ברבעון השלישי. החברה מפתחת בשיתוף עם ג'ונס",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=639a902bb3bafce52d51be01d14a1b9ee9dc5d2c5852c02ec1524d04e22a7fe3",
-      "at": "2026-12-04T07:10:02.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "CRWD",
-      "headline": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-      "detail": "מניות הסייבר קראודסטרייק ופאלו אלטו זינקו ביום חמישי בכ-14% ו-15% בהתאמה, על רקע אזהרה דחופה מצד חברות טכנולוגיה גדולות והממשל על פגיעות מערכות דיגיטליות עקב בינה מלאכותית.",
-      "weight": 2.2,
-      "href": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
-      "at": "2026-12-03T20:22:11.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "BRK.B",
-      "headline": "What will happen to Warren Buffett’s $158 billion fortune?",
-      "detail": "וורן באפט הלך לעולמו והותיר אחריו הון של 158 מיליארד דולר, המורכב כמעט כולו ממניות Berkshire Hathaway. לפי תוכנית עיזבון מעודכנת, כל המניות יועברו לארבע קרנות וקרן צדקה חדשה בניהול שלושת ילד",
-      "weight": 2.2,
-      "href": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
-      "at": "2026-12-03T12:41:11.000Z"
+      "ticker": "MSFT",
+      "headline": "MSFT זזה למטה הרבה מעבר לרגיל שלה",
+      "detail": "-4.00% ביום — פי 2.2 מסטיית התקן היומית שלה ברבעון האחרון",
+      "weight": 2.231976297120463,
+      "href": "/company/MSFT",
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "story",
       "ticker": "NVDA",
-      "headline": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs",
-      "detail": "מניית Nvidia ירדה ב-25% בנובמבר ורשמה את החודש הגרוע ביותר מאז אפריל 2022, תוך שהיא גוררת ירידות בקרנות סל גלובליות בארה\"ב ומחוצה לה. המשקיעים הפנו הון לקרנות ענק דפנסיביות, כאשר קרן VOO גיי",
+      "headline": "Where Jim Cramer stands on Nvidia after another brutal week",
+      "detail": "מניית Nvidia ירדה ב-8% לאחר שדווח כי החברה עשויה לעכב את הגשת דוח ה-10-Q שלה ל-SEC. בנוסף, מניות הבינה המלאכותית ירדו בעקבות דיווח לפיו OpenAI מתקשה לעמוד ביעדי ההכנסות שלה לרבעון הרביעי, ומ",
       "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=b22cbc749eeb00971b2781c8217118ba60d2939a8e2799beb157957fb9d2622b",
-      "at": "2026-12-04T07:20:03.000Z"
+      "href": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html",
+      "at": "2026-12-04T18:09:52.000Z"
     },
     {
       "kind": "story",
-      "ticker": "CVX",
-      "headline": "Chevron's 2027 Capex Plan: Can Capital Discipline Fuel Growth?",
-      "detail": "שברון הודיעה על תקציב הוצאות הון (Capex) אורגני לשנת 2027 בסך של 18.5-19.5 מיליארד דולר, מתחת לטווח הארוך שלה. חברות האנרגיה אקסון מוביל וקונוקוויפיליפס פרסמו אף הן תוכניות להשקעות הון יעילו",
+      "ticker": "NVDA",
+      "headline": "Why Nvidia Stock Just Dropped Again",
+      "detail": "מניית אנבידיה ירדה ב-8% ל-138.58 דולר בעקבות דיווחים על עיכוב בהגשת דוח ה-10-Q שלה עקב בדיקת גילוי סיכון סביב שערוריות המעורבות את המנכ\"ל ג'נסן הואנג. בנוסף, המניה נפגעה מדיווח של וול סטריט ",
       "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=01f0130d13750c7b8df3d8d63aa314079628e5081ac332a0ae083de57be48549",
-      "at": "2026-12-03T15:28:00.000Z"
+      "href": "https://finnhub.io/api/news?id=b9f10a71c09a7a1547e4dd5b48b0beb8f2233d6b02ee376bc8547d2ca80f393a",
+      "at": "2026-12-04T17:45:02.000Z"
+    },
+    {
+      "kind": "story",
+      "ticker": "NVDA",
+      "headline": "Nvidia is 2026's worst chip stock as Micron races ahead",
+      "detail": "מניית Nvidia ירדה בכ-10% ואיבדה כטריליון דולר שווי שוק השנה, על רקע בעיות רגולטוריות, עדות הקונגרס של ג'נסן הואנג ועיכוב בדיווח הרבעוני. מנגד, מיקרון עלתה בכ-10% מאז הבלאק פריידיי והכפילה את",
+      "weight": 2.2,
+      "href": "https://finnhub.io/api/news?id=6b49228aa794fba4b7e7daef77201514123254d1d204945123c9e6aac2bb52a3",
+      "at": "2026-12-04T17:28:56.000Z"
+    },
+    {
+      "kind": "story",
+      "ticker": "DASH",
+      "headline": "Senators Tell the DOJ DoorDash’s $17 Billion Instacart Deal “Appears” Illegal",
+      "detail": "ארבעה סנאטורים פנו למשרד המשפטים בבקשה לעצור את עסקת הרכישה של Instacart על ידי DoorDash בשווי של 17 מיליארד דולר, בטענה כי היא אינה חוקית לכאורה.",
+      "weight": 2.2,
+      "href": "https://finnhub.io/api/news?id=8b6e7ac21784b13b30588af2deb79d4652cc4b51f0d31cd47edff0f353dec79b",
+      "at": "2026-12-04T16:43:37.000Z"
+    },
+    {
+      "kind": "story",
+      "ticker": "NVDA",
+      "headline": "Our top 10 things to watch in the stock market Friday",
+      "detail": "סקירה שבועית של שוק ההון כוללת דיווחים על החמצת יעדי הכנסה של OpenAI, דוח תעסוקה חלש לנובמבר עם אובדן של 6,000 משרות, שורת שינויי המלצות ואנליזה למניות שונות כמו אנבידיה, פורד, בנק אוף אמריק",
+      "weight": 2.2,
+      "href": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "at": "2026-12-04T14:20:33.000Z"
+    },
+    {
+      "kind": "story",
+      "ticker": null,
+      "headline": "Treasury yields move lower as investors await jobs data",
+      "detail": "תשואות האג\"ח הממשלתיות בארצות הברית ירדו ביום שישי לאחר שנתוני התעסוקה לחודש נובמבר הציגו ירידה בלתי צפויה של 6,000 משרות, לעומת צפי לעלייה של 86,000. תשואת האג\"ח ל-10 שנים ירדה ב-7 נקודות ב",
+      "weight": 2.2,
+      "href": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "at": "2026-12-04T09:51:03.000Z"
     },
     {
       "kind": "move",
-      "ticker": "MCHP",
-      "headline": "MCHP זזה למעלה הרבה מעבר לרגיל שלה",
-      "detail": "8.10% ביום — פי 2.2 מסטיית התקן היומית שלה ברבעון האחרון",
-      "weight": 2.163362638650301,
-      "href": "/company/MCHP",
-      "at": "2026-12-04T08:59:26.862Z"
+      "ticker": "ORCL",
+      "headline": "ORCL זזה למטה הרבה מעבר לרגיל שלה",
+      "detail": "-9.59% ביום — פי 2.1 מסטיית התקן היומית שלה ברבעון האחרון",
+      "weight": 2.1422846121178596,
+      "href": "/company/ORCL",
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
-      "kind": "range",
-      "ticker": "NXPI",
-      "headline": "NXPI בשיא של רבעון",
-      "detail": "הסגירה האחרונה 286.82 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/NXPI",
-      "at": "2026-12-04T08:59:26.862Z"
+      "kind": "move",
+      "ticker": "AVGO",
+      "headline": "AVGO זזה למטה הרבה מעבר לרגיל שלה",
+      "detail": "-7.59% ביום — פי 2.1 מסטיית התקן היומית שלה ברבעון האחרון",
+      "weight": 2.115319954016585,
+      "href": "/company/AVGO",
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "range",
       "ticker": "MSFT",
       "headline": "MSFT בשפל של רבעון",
-      "detail": "הסגירה האחרונה 467.11 היא הנמוכה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 448.42 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/MSFT",
-      "at": "2026-12-04T08:59:26.862Z"
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "range",
       "ticker": "NOW",
       "headline": "NOW בשפל של רבעון",
-      "detail": "הסגירה האחרונה 87.75 היא הנמוכה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 85.55 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/NOW",
-      "at": "2026-12-04T08:59:26.862Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "ADBE",
-      "headline": "ADBE בשפל של רבעון",
-      "detail": "הסגירה האחרונה 217.81 היא הנמוכה ביותר מתוך 63 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/ADBE",
-      "at": "2026-12-04T08:59:26.862Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "WDAY",
-      "headline": "WDAY בשפל של רבעון",
-      "detail": "הסגירה האחרונה 170.55 היא הנמוכה ביותר מתוך 63 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/WDAY",
-      "at": "2026-12-04T08:59:26.862Z"
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "range",
       "ticker": "PANW",
       "headline": "PANW בשיא של רבעון",
-      "detail": "הסגירה האחרונה 461.91 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 461.23 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/PANW",
-      "at": "2026-12-04T08:59:26.862Z"
+      "at": "2026-12-04T18:40:22.352Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "ORCL",
+      "headline": "ORCL בשפל של רבעון",
+      "detail": "הסגירה האחרונה 97.36 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/ORCL",
+      "at": "2026-12-04T18:40:22.352Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "SPOT",
+      "headline": "SPOT בשיא של רבעון",
+      "detail": "הסגירה האחרונה 635.81 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/SPOT",
+      "at": "2026-12-04T18:40:22.352Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "AMGN",
+      "headline": "AMGN בשיא של רבעון",
+      "detail": "הסגירה האחרונה 484.49 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/AMGN",
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "range",
       "ticker": "REGN",
       "headline": "REGN בשיא של רבעון",
-      "detail": "הסגירה האחרונה 1001.37 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 1014.05 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/REGN",
-      "at": "2026-12-04T08:59:26.862Z"
+      "at": "2026-12-04T18:40:22.352Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "BAC",
+      "headline": "BAC בשפל של רבעון",
+      "detail": "הסגירה האחרונה 46.56 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/BAC",
+      "at": "2026-12-04T18:40:22.352Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "PNC",
+      "headline": "PNC בשפל של רבעון",
+      "detail": "הסגירה האחרונה 212.88 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/PNC",
+      "at": "2026-12-04T18:40:22.352Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "MCD",
+      "headline": "MCD בשיא של רבעון",
+      "detail": "הסגירה האחרונה 283.58 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/MCD",
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "range",
       "ticker": "PG",
       "headline": "PG בשיא של רבעון",
-      "detail": "הסגירה האחרונה 175.15 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 175.85 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/PG",
-      "at": "2026-12-04T08:59:26.862Z"
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "range",
-      "ticker": "TSLA",
-      "headline": "TSLA בשיא של רבעון",
-      "detail": "הסגירה האחרונה 424.76 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "ticker": "TGT",
+      "headline": "TGT בשיא של רבעון",
+      "detail": "הסגירה האחרונה 177.18 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
-      "href": "/company/TSLA",
-      "at": "2026-12-04T08:59:26.862Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "LOW",
-      "headline": "LOW בשיא של רבעון",
-      "detail": "הסגירה האחרונה 238.08 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/LOW",
-      "at": "2026-12-04T08:59:26.862Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "NOC",
-      "headline": "NOC בשיא של רבעון",
-      "detail": "הסגירה האחרונה 585.63 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/NOC",
-      "at": "2026-12-04T08:59:26.862Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "HON",
-      "headline": "HON בשיא של רבעון",
-      "detail": "הסגירה האחרונה 237.32 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/HON",
-      "at": "2026-12-04T08:59:26.862Z"
+      "href": "/company/TGT",
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "range",
       "ticker": "RTX",
       "headline": "RTX בשיא של רבעון",
-      "detail": "הסגירה האחרונה 205.49 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 206.95 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/RTX",
-      "at": "2026-12-04T08:59:26.862Z"
+      "at": "2026-12-04T18:40:22.352Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "LOW",
+      "headline": "LOW בשיא של רבעון",
+      "detail": "הסגירה האחרונה 239.92 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/LOW",
+      "at": "2026-12-04T18:40:22.352Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "NOC",
+      "headline": "NOC בשיא של רבעון",
+      "detail": "הסגירה האחרונה 585.51 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/NOC",
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "range",
       "ticker": "GD",
       "headline": "GD בשיא של רבעון",
-      "detail": "הסגירה האחרונה 374.17 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 378.02 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/GD",
-      "at": "2026-12-04T08:59:26.862Z"
+      "at": "2026-12-04T18:40:22.352Z"
     },
     {
       "kind": "range",
       "ticker": "UPS",
       "headline": "UPS בשיא של רבעון",
-      "detail": "הסגירה האחרונה 119.13 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 119.63 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/UPS",
-      "at": "2026-12-04T08:59:26.862Z"
+      "at": "2026-12-04T18:40:22.352Z"
     }
   ]
 }
