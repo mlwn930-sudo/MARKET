@@ -1,7 +1,21 @@
 {
-  "builtAt": "2026-12-08T12:36:21.187Z",
+  "builtAt": "2026-12-08T23:57:28.842Z",
   "followed": 2,
   "findings": [
+    {
+      "kind": "thesis",
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "headline": "NVDA: NVIDIA Corporation עוברת את מבחן הליבה, ו6 ממצאים תומכים בקריאה קדימה.",
+      "detail": "המדדים שהתזה נשענת עליהם זזו מספיק כדי לשנות את הניסוח שלה.",
+      "weight": 94,
+      "grade": "likely",
+      "dedupeKey": "NVDA|price|EV/EBITDA=15.6x,P/E=16.4x",
+      "relevance": "high",
+      "relevanceWhy": "שינוי בתזה בדרגת טענה סבירה · מהותיות 94",
+      "at": "2026-12-08T23:57:28.842Z",
+      "href": "/company/NVDA"
+    },
     {
       "kind": "thesis",
       "ticker": "NVDA",
@@ -13,7 +27,7 @@
       "dedupeKey": "NVDA|price|EV/EBITDA=17.8x,P/E=18.7x",
       "relevance": "high",
       "relevanceWhy": "שינוי בתזה בדרגת טענה סבירה · מהותיות 94",
-      "at": "2026-12-08T12:36:21.187Z",
+      "at": "2026-12-08T23:57:28.842Z",
       "href": "/company/NVDA"
     },
     {
@@ -27,35 +41,7 @@
       "dedupeKey": "TTWO|price|EV/EBITDA=3035.0x",
       "relevance": "high",
       "relevanceWhy": "שינוי בתזה בדרגת טענה סבירה · מהותיות 91",
-      "at": "2026-12-08T12:36:21.187Z",
-      "href": "/company/TTWO"
-    },
-    {
-      "kind": "news",
-      "ticker": "TTWO",
-      "company": "TTWO",
-      "headline": "TTWO: מודי'ס העלתה את דירוג האשראי של Take-Two ל-Baa1 מ-Baa2 והעניקה תחזית יציבה, הודעה על השקת Grand Theft Auto VI שמחזקת את…",
-      "detail": "העלאת דירוג האשראי משקפת צפי לגידול משמעותי בנט בווקינגס, במרג'ינים ובתזרים המזומנים החופשי בזכות ההשקה של GTA VI, מה שמאיץ את הפחתת החוב של החברה.\n\nתגובת מחיר: הכתבה אינה מציינת תגובת מחיר.\n\nשרשרת הערך: האירוע משפיע ישירות על Take-Two; חברות מתחרות בתחום הגיימינג עשויות להיות מושפעות משינוי בנתחי השוק ומהביקושים למשחקי AAA.\n\nהכותרת במקור: Moody’s upgrades Take-Two to Baa1 on record Grand Theft Auto VI launch · Yahoo",
-      "weight": 2.25,
-      "grade": null,
-      "dedupeKey": "https://finnhub.io/api/news?id=723040ff40ddba7c97c4efec671219c09984198b500bba755fd7c9e2605b1980",
-      "relevance": "high",
-      "relevanceWhy": "זרז עסקי בעל השפעה גבוהה לפי הקריאה · השקת משחק מרכזית שצפויה לשנות את מבנה התזרים והיכולת הפיננסית של החברה באמצעות הכנסות שיא ומונטיזציה ארוכת טווח.",
-      "at": "2026-12-08T12:36:21.187Z",
-      "href": "/company/TTWO"
-    },
-    {
-      "kind": "news",
-      "ticker": "TTWO",
-      "company": "TTWO",
-      "headline": "TTWO: מניית Take-Two עלתה ב-11% בחודש שעד ה-4 בדצמבר. המשחק Grand Theft Auto VI יצא למכירה ב-19 בנובמבר עם 32.5 מיליון עותקים…",
-      "detail": "תוצאות החברה תלויות בהצלחת המסחור של GTA VI ובשיפור ההוצאה בתוך המשחק של NBA 2K27. אי עמידה ביעדי המכירות או איטיות בהתאוששות ההכנסות מהמשחקים עלולות לפגוע ביעדי תזרים המזומנים של החברה וביכולתה לעבור ממצב של עודף חוב למצב של יותר מזומן מחוב עד סוף שנת הכספים.\n\nתגובת מחיר: מניות Take-Two עלו ב-11% בחודש שעד ה-4 בדצמבר, בזמן שה-S&P 500 ירד ב-5%, מה שמצביע על תמחור ציפיות חיובי לקראת השקת Grand Theft Auto VI.\n\nשרשרת הערך: האירוע נוגע ישירות לחברת Take-Two Interactive Software. אין בכתבה אזכור ישיר של ספקים, לקוחות או מתחרים בשרשרת הערך שעשויים להיות מושפעים מכך באופן ישיר.\n\nהכותרת במקור: What Will Decide Take-Two Stock Over The Next Six Months? · Yahoo",
-      "weight": 2.25,
-      "grade": null,
-      "dedupeKey": "https://finnhub.io/api/news?id=5c99cf239d6e2f9a0defef1b67f12f9e2237c272981aa5d77c4f0f410d8ac790",
-      "relevance": "medium",
-      "relevanceWhy": "זרז עסקי, בהשפעה בינונית או נמוכה · פרסום דוחות הכספים בפברואר 2027, שיכללו לראשונה את נתוני המכירות של GTA VI ויבחנו האם חל שיפור בהוצאות השחקנים ב-NBA 2K27, מהווה זרז שכן הוא יקבע את תחזית התזרים העתידי של החברה לש",
-      "at": "2026-12-08T12:36:21.187Z",
+      "at": "2026-12-08T23:57:28.842Z",
       "href": "/company/TTWO"
     }
   ]
