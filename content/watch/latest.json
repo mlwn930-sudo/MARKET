@@ -1,149 +1,86 @@
 {
-  "builtAt": "2026-12-21T08:03:34.916Z",
+  "builtAt": "2026-12-21T19:39:18.829Z",
   "universe": 123,
   "priced": 123,
   "counts": {
-    "move": 3,
-    "opportunity": 0,
-    "range": 6,
+    "move": 0,
+    "opportunity": 1,
+    "range": 7,
     "event": 0,
-    "story": 6
+    "story": 0
   },
   "findings": [
     {
-      "kind": "move",
-      "ticker": "NKE",
-      "headline": "NKE זזה למטה הרבה מעבר לרגיל שלה",
-      "detail": "-6.65% ביום — פי 2.8 מסטיית התקן היומית שלה ברבעון האחרון",
-      "weight": 2.7542997300007337,
-      "href": "/company/NKE",
-      "at": "2026-12-21T08:03:34.916Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "TSM",
-      "headline": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
-      "detail": "TSMC מתכננת להקים קמפוס שבבים בטקסס בעלות של 22.6 מיליארד דולר לייצור בטכנולוגיית 2 ננומטר, בתמיכת מענקים מדינתיים בסך של למעלה מ-261 מיליון דולר ולמרות בעיות אספקת מים בלתי פתורות.",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=594f432fe2076416121510aadc30ad038c1e4b043543a5a7ff4a8fa3c12f6315",
-      "at": "2026-12-20T15:30:00.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "NVDA",
-      "headline": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Mo",
-      "detail": "אנליסטים ב-Bernstein מעריכים שמודל השכרת שבבים של Nvidia עשוי להציע כלכלה אטרקטיבית יותר ממכירת חומרה ישירה, בין היתר בשל עלות רכישה אפקטיבית הנמוכה פי ארבעה ל-Nvidia ועלויות מימון מינימליות",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=11f536d7bb4a7e4e7356b12fed07ddf2f78a928301c1cabac7277ff5cefeb628",
-      "at": "2026-12-21T03:31:09.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "NVDA",
-      "headline": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
-      "detail": "מניית Nvidia ירדה בכמעט 50% מאז השיא בתחילת אוקטובר, על רקע חששות מהוצאות על מחשוב בינה מלאכותית, פרשת מעורבות של המנכ\"ל Jensen Huang וחקירה בגין הפרת חוקי ייצוא. למרות זאת, החברה צומחת בקצב",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=112b97b9741626da944dc2041a6f97ffdedfac4366fb449eee206328689c18d3",
-      "at": "2026-12-21T02:31:01.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "NVDA",
-      "headline": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
-      "detail": "ספייס אקס דחתה את טיסת הבכורה של סטארשיפ 16 עקב דליפת דלק. אנבידיה עומדת בפני חקירות הברחת שבבים וחקיקה מחמירה של הסנאט האמריקאי. טסלה זכתה בתמיכת מדינות האיחוד האירופי במערכת הנהיגה האוטונו",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=a6b4d448b03c8fd53632dc38c474160360950c135680d9c73c76ac37f0e421af",
-      "at": "2026-12-21T02:20:58.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "LLY",
-      "headline": "Eli Lilly’s CEO, David Ricks, Just Announced Great News for Investors",
-      "detail": "מנכ\"ל אלי לילי, דייוויד ריקס, ציין כי שוק הטיפולים בהשמנה עדיין לא מנוצל באופן משמעותי, כאשר רק אחד מכל עשרה אנשים בארה\"ב שיכולים להרוויח מתרופות אלו מקבל אותן. בנוסף, החברה צפויה להשיק תרופ",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=dbf0cef8e612ade518c501999dfd8440b3dc0a7b559c862d758fa68372aabfab",
-      "at": "2026-12-20T22:20:02.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "LLY",
-      "headline": "Eli Lilly's Next Weight-Loss Drug Just Beat Its Current Best Seller. Here's What It Means for Novo Nordisk, Viking, and Pfizer.",
-      "detail": "אלי לילי דיווחה כי תרופת ההרזיה הניסיונית שלה, retatrutide, הציגה יעילות גבוהה יותר אך פרופיל סבילות נמוך יותר בהשוואה לתרופת הדגל הנוכחית שלה, Zepbound, בניסוי שלב 3. החברה מתכננת להגיש בקש",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=ebc8735133c26edde8420f123b034d2dc529c1d7e8dee0f0577cff8864016154",
-      "at": "2026-12-20T12:40:02.000Z"
-    },
-    {
-      "kind": "move",
-      "ticker": "AAPL",
-      "headline": "AAPL זזה למעלה הרבה מעבר לרגיל שלה",
-      "detail": "2.75% ביום — פי 2.1 מסטיית התקן היומית שלה ברבעון האחרון",
-      "weight": 2.061026078445813,
-      "href": "/company/AAPL",
-      "at": "2026-12-21T08:03:34.916Z"
-    },
-    {
-      "kind": "move",
-      "ticker": "TMUS",
-      "headline": "TMUS זזה למעלה הרבה מעבר לרגיל שלה",
-      "detail": "5.42% ביום — פי 2.1 מסטיית התקן היומית שלה ברבעון האחרון",
-      "weight": 2.0549513885037674,
-      "href": "/company/TMUS",
-      "at": "2026-12-21T08:03:34.916Z"
+      "kind": "opportunity",
+      "ticker": "EBAY",
+      "headline": "EBAY עוברת 8 מתוך 10 המבחנים, ובשפל של רבעון",
+      "detail": "הסגירה 99.01 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 10 המבחנים",
+      "weight": 2.6,
+      "href": "/company/EBAY",
+      "at": "2026-12-21T19:39:18.829Z"
     },
     {
       "kind": "range",
       "ticker": "AVGO",
       "headline": "AVGO בשיא של רבעון",
-      "detail": "הסגירה האחרונה 391.05 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 393.88 היא הגבוהה ביותר מתוך 65 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/AVGO",
-      "at": "2026-12-21T08:03:34.916Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "PANW",
-      "headline": "PANW בשיא של רבעון",
-      "detail": "הסגירה האחרונה 487.45 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/PANW",
-      "at": "2026-12-21T08:03:34.916Z"
+      "at": "2026-12-21T19:39:18.829Z"
     },
     {
       "kind": "range",
       "ticker": "CRM",
       "headline": "CRM בשפל של רבעון",
-      "detail": "הסגירה האחרונה 157.66 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 155.80 היא הנמוכה ביותר מתוך 65 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/CRM",
-      "at": "2026-12-21T08:03:34.916Z"
+      "at": "2026-12-21T19:39:18.829Z"
     },
     {
       "kind": "range",
-      "ticker": "NKE",
-      "headline": "NKE בשפל של רבעון",
-      "detail": "הסגירה האחרונה 31.75 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "ticker": "PANW",
+      "headline": "PANW בשיא של רבעון",
+      "detail": "הסגירה האחרונה 491.25 היא הגבוהה ביותר מתוך 65 ימי מסחר ברבעון",
       "weight": 1.8,
-      "href": "/company/NKE",
-      "at": "2026-12-21T08:03:34.916Z"
+      "href": "/company/PANW",
+      "at": "2026-12-21T19:39:18.829Z"
     },
     {
       "kind": "range",
-      "ticker": "CHTR",
-      "headline": "CHTR בשיא של רבעון",
-      "detail": "הסגירה האחרונה 183.91 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "ticker": "EBAY",
+      "headline": "EBAY בשפל של רבעון",
+      "detail": "הסגירה האחרונה 99.01 היא הנמוכה ביותר מתוך 65 ימי מסחר ברבעון",
       "weight": 1.8,
-      "href": "/company/CHTR",
-      "at": "2026-12-21T08:03:34.916Z"
+      "href": "/company/EBAY",
+      "at": "2026-12-21T19:39:18.829Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "DHR",
+      "headline": "DHR בשיא של רבעון",
+      "detail": "הסגירה האחרונה 238.01 היא הגבוהה ביותר מתוך 65 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/DHR",
+      "at": "2026-12-21T19:39:18.829Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "GE",
+      "headline": "GE בשיא של רבעון",
+      "detail": "הסגירה האחרונה 347.68 היא הגבוהה ביותר מתוך 65 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/GE",
+      "at": "2026-12-21T19:39:18.829Z"
     },
     {
       "kind": "range",
       "ticker": "VZ",
       "headline": "VZ בשיא של רבעון",
-      "detail": "הסגירה האחרונה 50.11 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 50.30 היא הגבוהה ביותר מתוך 65 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/VZ",
-      "at": "2026-12-21T08:03:34.916Z"
+      "at": "2026-12-21T19:39:18.829Z"
     }
   ]
 }
