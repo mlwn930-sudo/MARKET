@@ -1,140 +1,194 @@
 {
-  "builtAt": "2026-12-23T08:02:45.767Z",
+  "builtAt": "2026-12-23T17:00:25.337Z",
   "universe": 123,
   "priced": 123,
   "counts": {
-    "move": 1,
+    "move": 4,
     "opportunity": 1,
-    "range": 8,
+    "range": 11,
     "event": 0,
     "story": 4
   },
   "findings": [
     {
-      "kind": "opportunity",
-      "ticker": "EBAY",
-      "headline": "EBAY עוברת 8 מתוך 10 המבחנים, ובשפל של רבעון",
-      "detail": "הסגירה 101.13 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 10 המבחנים",
-      "weight": 2.6,
-      "href": "/company/EBAY",
-      "at": "2026-12-23T08:02:45.767Z"
+      "kind": "move",
+      "ticker": "CDNS",
+      "headline": "CDNS זזה למטה הרבה מעבר לרגיל שלה",
+      "detail": "-14.56% ביום — פי 4.9 מסטיית התקן היומית שלה ברבעון האחרון",
+      "weight": 4.8789196441090175,
+      "href": "/company/CDNS",
+      "at": "2026-12-23T17:00:25.337Z"
     },
     {
       "kind": "move",
-      "ticker": "TGT",
-      "headline": "TGT זזה למטה הרבה מעבר לרגיל שלה",
-      "detail": "-4.58% ביום — פי 2.3 מסטיית התקן היומית שלה ברבעון האחרון",
-      "weight": 2.3021610657380176,
-      "href": "/company/TGT",
-      "at": "2026-12-23T08:02:45.767Z"
+      "ticker": "SNPS",
+      "headline": "SNPS זזה למטה הרבה מעבר לרגיל שלה",
+      "detail": "-11.12% ביום — פי 3.2 מסטיית התקן היומית שלה ברבעון האחרון",
+      "weight": 3.206739374929755,
+      "href": "/company/SNPS",
+      "at": "2026-12-23T17:00:25.337Z"
+    },
+    {
+      "kind": "opportunity",
+      "ticker": "EBAY",
+      "headline": "EBAY עוברת 8 מתוך 10 המבחנים, ובשפל של רבעון",
+      "detail": "הסגירה 98.72 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 10 המבחנים",
+      "weight": 2.6,
+      "href": "/company/EBAY",
+      "at": "2026-12-23T17:00:25.337Z"
+    },
+    {
+      "kind": "story",
+      "ticker": "AMZN",
+      "headline": "Is Now a Good Time to Buy Amazon Stock?",
+      "detail": "מניית אמזון נסחרת בדשדוש מאז חודש אפריל, על רקע חשש המשקיעים מהוצאות הון (capex) של 220 מיליארד דולר השנה על מרכזי נתונים, עם ציפייה לסכומים גבוהים אף יותר ב-2027. מנכ״ל החברה אנדי גאסי ציין",
+      "weight": 2.2,
+      "href": "https://finnhub.io/api/news?id=0147cd078b3342634c83244061cbe0ed78a4dc2675802763426519868894fc58",
+      "at": "2026-12-23T15:50:01.000Z"
     },
     {
       "kind": "story",
       "ticker": null,
-      "headline": "Stocks stumble as sweeping US chip curbs revive AI doubts - Reuters",
-      "detail": "מניות הטכנולוגיה ירדו בעקבות מגבלות חדשות ונרחבות של ארה\"ב על יצוא שבבים, מה שהעלה מחדש ספקות לגבי תחום הבינה מלאכותית.",
+      "headline": "The U.S.-China Chip War Is Back",
+      "detail": "הארצות הברית שוקלת מגבלות יצוא חדשות על ציוד למוליכים למחצה, אשר עשויות לנתב מחדש את הביקוש לציוד ופגוע בהכנסות משירותי בסיס מותקן בסין שקשה יהיה להחליפן.",
       "weight": 2.2,
-      "href": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-      "at": "2026-12-23T06:36:54.000Z"
+      "href": "https://finnhub.io/api/news?id=b66403dd4b7f5738fcc19ddbdf683771090ba413a65b049e9e2a17aa2fe306e6",
+      "at": "2026-12-23T07:30:41.000Z"
     },
     {
       "kind": "story",
       "ticker": "NVDA",
-      "headline": "Dan Ives Says Jensen Huang Has The ‘Wrong View’ On Nvidia Succession — Warns Battle Will Spill Into 2027",
-      "detail": "אנליסטים ובהם דן אייבס מזהירים כי מנכ\"ל Nvidia, ג'נסן הואנג, חייב לגבש תוכנית ירושה ברורה, בעוד S&P הורדת את דירוג האשראי של החברה מ-AA ל-AA- בשל כשלי פיקוח ניהוליים. בנוסף, החברה מתמודדת עם",
+      "headline": "Trump to Veto Chip Export Restrictions Bill? President Warns Curbs Could Hurt Semiconductor Stocks 'Very Substantially'",
+      "detail": "הנשיא טראמפ מזהיר כי מגבלות היצוא על שבבים לסין עלולות לפגוע באופן משמעותי במניות השבבים האמריקאיות, בזמן שהוא שוקל האם לחתום על הצעת החוק בנושא.",
       "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=c81c14999b1e88a510f635e4e8974b6402c7473340204454f261efdff698a393",
-      "at": "2026-12-23T05:48:49.000Z"
+      "href": "https://finnhub.io/api/news?id=d6fa2016989c03caaca68ac416379a74913d28fd6d1def424d6a48e681467652",
+      "at": "2026-12-23T04:08:58.000Z"
     },
     {
       "kind": "story",
-      "ticker": "NVDA",
-      "headline": "Dan Ives Says Jensen Huang Has The ‘Wrong View’ On Nvidia Succession — Warns Battle Will Spill Into 2027",
-      "detail": "אנליסטים ובהם דן אייבס מזהירים כי מנכ\"ל Nvidia, ג'נסן הואנג, חייב לגבש תוכנית ירושה ברורה, בעוד S&P הורדת את דירוג האשראי של החברה מ-AA ל-AA- בשל כשלי פיקוח ניהוליים. בנוסף, החברה מתמודדת עם",
+      "ticker": "AMZN",
+      "headline": "Is Now a Good Time to Buy Amazon Stock?",
+      "detail": "מניית אמזון נסחרת בדשדוש מאז חודש אפריל, על רקע חשש המשקיעים מהוצאות הון (capex) של 220 מיליארד דולר השנה על מרכזי נתונים, עם ציפייה לסכומים גבוהים אף יותר ב-2027. מנכ״ל החברה אנדי גאסי ציין",
       "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=c81c14999b1e88a510f635e4e8974b6402c7473340204454f261efdff698a393",
-      "at": "2026-12-23T05:48:49.000Z"
+      "href": "https://finnhub.io/api/news?id=0147cd078b3342634c83244061cbe0ed78a4dc2675802763426519868894fc58",
+      "at": "2026-12-23T15:50:01.000Z"
     },
     {
-      "kind": "story",
-      "ticker": "RBLX",
-      "headline": "Roblox Soars 11% in a Week as Oppenheimer Calls Its Holiday Engagement “The Strongest Since 2019”",
-      "detail": "מניית Roblox עלתה ב-11% בשבוע שהסתיים ב-21 בדצמבר, בעיקר בעקבות העלאת מחיר יעד ל-84 דולר על ידי אופנהיימר שדיווח על מעורבות חסרת תקדים מאז 2019. בנוסף, חברת המשחקים עמדה בפני תביעה מצד ה-FTC",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=b9c2d23b4d4354c799a44043c49c0f100ca516e6744668fe3b5762f88594dbda",
-      "at": "2026-12-22T11:49:28.000Z"
+      "kind": "move",
+      "ticker": "GILD",
+      "headline": "GILD זזה למעלה הרבה מעבר לרגיל שלה",
+      "detail": "3.89% ביום — פי 2.1 מסטיית התקן היומית שלה ברבעון האחרון",
+      "weight": 2.0931914186005844,
+      "href": "/company/GILD",
+      "at": "2026-12-23T17:00:25.337Z"
     },
     {
-      "kind": "range",
-      "ticker": "AVGO",
-      "headline": "AVGO בשיא של רבעון",
-      "detail": "הסגירה האחרונה 388.94 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/AVGO",
-      "at": "2026-12-23T08:02:45.767Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "CRM",
-      "headline": "CRM בשפל של רבעון",
-      "detail": "הסגירה האחרונה 154.69 היא הנמוכה ביותר מתוך 63 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/CRM",
-      "at": "2026-12-23T08:02:45.767Z"
+      "kind": "move",
+      "ticker": "DIS",
+      "headline": "DIS זזה למעלה הרבה מעבר לרגיל שלה",
+      "detail": "3.39% ביום — פי 2.0 מסטיית התקן היומית שלה ברבעון האחרון",
+      "weight": 2.018307938436799,
+      "href": "/company/DIS",
+      "at": "2026-12-23T17:00:25.337Z"
     },
     {
       "kind": "range",
       "ticker": "PANW",
       "headline": "PANW בשיא של רבעון",
-      "detail": "הסגירה האחרונה 492.88 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 498.44 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/PANW",
-      "at": "2026-12-23T08:02:45.767Z"
+      "at": "2026-12-23T17:00:25.337Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "CRM",
+      "headline": "CRM בשפל של רבעון",
+      "detail": "הסגירה האחרונה 153.71 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/CRM",
+      "at": "2026-12-23T17:00:25.337Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "CDNS",
+      "headline": "CDNS בשפל של רבעון",
+      "detail": "הסגירה האחרונה 275.48 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/CDNS",
+      "at": "2026-12-23T17:00:25.337Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "AMZN",
+      "headline": "AMZN בשיא של רבעון",
+      "detail": "הסגירה האחרונה 270.63 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/AMZN",
+      "at": "2026-12-23T17:00:25.337Z"
     },
     {
       "kind": "range",
       "ticker": "EBAY",
       "headline": "EBAY בשפל של רבעון",
-      "detail": "הסגירה האחרונה 101.13 היא הנמוכה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 98.72 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/EBAY",
-      "at": "2026-12-23T08:02:45.767Z"
+      "at": "2026-12-23T17:00:25.337Z"
     },
     {
       "kind": "range",
-      "ticker": "DHR",
-      "headline": "DHR בשיא של רבעון",
-      "detail": "הסגירה האחרונה 237.43 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "ticker": "V",
+      "headline": "V בשיא של רבעון",
+      "detail": "הסגירה האחרונה 441.00 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
-      "href": "/company/DHR",
-      "at": "2026-12-23T08:02:45.767Z"
+      "href": "/company/V",
+      "at": "2026-12-23T17:00:25.337Z"
     },
     {
       "kind": "range",
-      "ticker": "TMO",
-      "headline": "TMO בשיא של רבעון",
-      "detail": "הסגירה האחרונה 718.05 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "ticker": "DIS",
+      "headline": "DIS בשיא של רבעון",
+      "detail": "הסגירה האחרונה 135.16 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
-      "href": "/company/TMO",
-      "at": "2026-12-23T08:02:45.767Z"
+      "href": "/company/DIS",
+      "at": "2026-12-23T17:00:25.337Z"
     },
     {
       "kind": "range",
       "ticker": "GE",
       "headline": "GE בשיא של רבעון",
-      "detail": "הסגירה האחרונה 347.91 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 352.84 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/GE",
-      "at": "2026-12-23T08:02:45.767Z"
+      "at": "2026-12-23T17:00:25.337Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "GD",
+      "headline": "GD בשיא של רבעון",
+      "detail": "הסגירה האחרונה 379.07 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/GD",
+      "at": "2026-12-23T17:00:25.337Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "RTX",
+      "headline": "RTX בשיא של רבעון",
+      "detail": "הסגירה האחרונה 208.10 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/RTX",
+      "at": "2026-12-23T17:00:25.337Z"
     },
     {
       "kind": "range",
       "ticker": "VZ",
       "headline": "VZ בשיא של רבעון",
-      "detail": "הסגירה האחרונה 50.41 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 50.90 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/VZ",
-      "at": "2026-12-23T08:02:45.767Z"
+      "at": "2026-12-23T17:00:25.337Z"
     }
   ]
 }
