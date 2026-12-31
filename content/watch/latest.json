@@ -1,41 +1,50 @@
 {
-  "builtAt": "2026-12-31T08:45:33.963Z",
+  "builtAt": "2026-12-31T17:38:49.189Z",
   "universe": 123,
   "priced": 123,
   "counts": {
-    "move": 1,
-    "opportunity": 2,
-    "range": 8,
+    "move": 0,
+    "opportunity": 4,
+    "range": 7,
     "event": 0,
-    "story": 7
+    "story": 6
   },
   "findings": [
     {
       "kind": "opportunity",
+      "ticker": "LRCX",
+      "headline": "LRCX עוברת 10 מתוך 10 המבחנים, ובשפל של רבעון",
+      "detail": "הסגירה 171.25 היא הנמוכה ביותר ברבעון, על חברה שעוברת 10 מתוך 10 המבחנים",
+      "weight": 2.6,
+      "href": "/company/LRCX",
+      "at": "2026-12-31T17:38:49.189Z"
+    },
+    {
+      "kind": "opportunity",
       "ticker": "AMAT",
       "headline": "AMAT עוברת 8 מתוך 10 המבחנים, ובשפל של רבעון",
-      "detail": "הסגירה 291.13 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 10 המבחנים",
+      "detail": "הסגירה 284.15 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 10 המבחנים",
       "weight": 2.6,
       "href": "/company/AMAT",
-      "at": "2026-12-31T08:45:33.963Z"
+      "at": "2026-12-31T17:38:49.189Z"
+    },
+    {
+      "kind": "opportunity",
+      "ticker": "BKNG",
+      "headline": "BKNG עוברת 8 מתוך 9 המבחנים, ובשפל של רבעון",
+      "detail": "הסגירה 144.64 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 9 המבחנים",
+      "weight": 2.6,
+      "href": "/company/BKNG",
+      "at": "2026-12-31T17:38:49.189Z"
     },
     {
       "kind": "opportunity",
       "ticker": "EBAY",
       "headline": "EBAY עוברת 8 מתוך 10 המבחנים, ובשפל של רבעון",
-      "detail": "הסגירה 95.34 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 10 המבחנים",
+      "detail": "הסגירה 95.03 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 10 המבחנים",
       "weight": 2.6,
       "href": "/company/EBAY",
-      "at": "2026-12-31T08:45:33.963Z"
-    },
-    {
-      "kind": "move",
-      "ticker": "ABT",
-      "headline": "ABT זזה למעלה הרבה מעבר לרגיל שלה",
-      "detail": "4.17% ביום — פי 2.4 מסטיית התקן היומית שלה ברבעון האחרון",
-      "weight": 2.3695282474987924,
-      "href": "/company/ABT",
-      "at": "2026-12-31T08:45:33.963Z"
+      "at": "2026-12-31T17:38:49.189Z"
     },
     {
       "kind": "story",
@@ -48,30 +57,21 @@
     },
     {
       "kind": "story",
-      "ticker": "ASML",
-      "headline": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML - Reuters",
-      "detail": "SK Hynix תרכוש מכונות ייצור שבבים מסוג DUV מ-ASML תמורת 6.9 מיליארד דולר.",
-      "weight": 2.2,
-      "href": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
-      "at": "2026-12-30T10:32:01.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "NVDA",
-      "headline": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
-      "detail": "תביעת בעלי מניות נגד Super Micro Computer טוענת למעורבות בהברחת שרתי נתונים המוגבלים לייצוא לסי בהיקף מוערך של 2.5 מיליארד דולר. לפי התביעה, עובד Nvidia קיבל שוחד כדי לאשר בדיקות של מרכזי נת",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=b400f2fb3a1d970f2d7d5623bb2a59a5a7d73d34bd835d9e0d14d899927b1262",
-      "at": "2026-12-31T06:13:21.000Z"
-    },
-    {
-      "kind": "story",
       "ticker": "TSM",
       "headline": "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices?",
       "detail": "TSMC הציגה תוכנית השקעות הון (capex) שיא של 80 מיליארד דולר לשנת 2027, לצד כוונה לייקר שבבים מתקדמים ב-5% עד 10% באותה שנה. מהלכים אלו נועדו להיערך לביקוש מתמשך מעומסי עבודה מבוססי AI.",
       "weight": 2.2,
       "href": "https://finnhub.io/api/news?id=6020b74cba0a2a5ed1be457738a911ac36281b611dac5a7074f5086c6e71795c",
       "at": "2026-12-30T20:07:30.000Z"
+    },
+    {
+      "kind": "story",
+      "ticker": null,
+      "headline": "Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters",
+      "detail": "איראן דיווחה ששבע מכליות נפט עלו באש לאחר שפגעו במוקשים ימיים במצר הורמוז.",
+      "weight": 2.2,
+      "href": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
+      "at": "2026-12-31T07:22:21.000Z"
     },
     {
       "kind": "story",
@@ -84,93 +84,84 @@
     },
     {
       "kind": "story",
-      "ticker": "ESLT",
-      "headline": "How Will ESLT's $4.9B German Missile Deals Shape Long-Term Growth?",
-      "detail": "אלביט מערכות הודיעה על חוזי טילים בגרמניה בהיקף של כ-4.9 מיליארד דולר, הכוללים אספקת תחמושת והקמת קו ייצור מקומי במסגרת הסכמים עם צבא גרמניה ועם Diehl Defence.",
+      "ticker": "XOM",
+      "headline": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+      "detail": "עיראק חתמה על הסכמים עם אקסון מוביל ושברון פיתוח שדות הנפט הענקיים מג'נון ומערב קורנה 2, בהתאמה. אקסון תכוון לכושר הפקה של 970 אלף חביות ביום בשדה מג'נון ותפתח את פרויקט אספקת מי הים המשותף,",
       "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=4956f5ca5473ede93de5e7e0529dec4cfff1f057526de5af577fe6c852c2cff1",
-      "at": "2026-12-30T13:11:00.000Z"
+      "href": "https://finnhub.io/api/news?id=d3c1020bd2ceaf8d1f58792bf98f966c291cb7e39be4fa4777b9f562a02eef2b",
+      "at": "2026-12-31T00:00:00.000Z"
     },
     {
       "kind": "story",
-      "ticker": "TTWO",
-      "headline": "Take Two Interactive Software (TTWO) After GTA VI Launch, Is The Valuation Already Priced In?",
-      "detail": "המשחק Grand Theft Auto VI הושק עם 32.5 מיליון עותקים בהזמנה מוקדמת והכנסות קמעונאיות של 3.79 מיליארד דולר ביום הראשון. מניית Take-Two Interactive ירדה כ-9.3% בחודש האחרון ו-17% מתחילת השנה.",
+      "ticker": "LMT",
+      "headline": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally?",
+      "detail": "לוקהיד מרטין הובילה את מניות הביטחון ב-2026 עם עלייה של 34.3% מתחילת השנה, לעומת עלייה של 15% ל-RTX וירידה של 4% ל-L3Harris. הראלי נתמך בהצעת תקציב ביטחוני של 1.5 טריליון דולר לשנת הכספים 20",
       "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=25b71030a08f25e4e04caff2afdb304eb93f5fdd7af95d2f6f96d1c90d52df10",
-      "at": "2026-12-30T14:10:36.000Z"
+      "href": "https://finnhub.io/api/news?id=bd9390bca60cd81930982bf7309742360164e7f111648e0bfbb75d84bbc9c8bc",
+      "at": "2026-12-31T13:29:14.000Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "LRCX",
+      "headline": "LRCX בשפל של רבעון",
+      "detail": "הסגירה האחרונה 171.25 היא הנמוכה ביותר מתוך 65 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/LRCX",
+      "at": "2026-12-31T17:38:49.189Z"
     },
     {
       "kind": "range",
       "ticker": "AMAT",
       "headline": "AMAT בשפל של רבעון",
-      "detail": "הסגירה האחרונה 291.13 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 284.15 היא הנמוכה ביותר מתוך 65 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/AMAT",
-      "at": "2026-12-31T08:45:33.963Z"
+      "at": "2026-12-31T17:38:49.189Z"
     },
     {
       "kind": "range",
       "ticker": "CRM",
       "headline": "CRM בשפל של רבעון",
-      "detail": "הסגירה האחרונה 152.95 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 150.90 היא הנמוכה ביותר מתוך 65 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/CRM",
-      "at": "2026-12-31T08:45:33.963Z"
+      "at": "2026-12-31T17:38:49.189Z"
     },
     {
       "kind": "range",
       "ticker": "CDNS",
       "headline": "CDNS בשפל של רבעון",
-      "detail": "הסגירה האחרונה 272.15 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 266.98 היא הנמוכה ביותר מתוך 65 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/CDNS",
-      "at": "2026-12-31T08:45:33.963Z"
+      "at": "2026-12-31T17:38:49.189Z"
     },
     {
       "kind": "range",
-      "ticker": "PLTR",
-      "headline": "PLTR בשיא של רבעון",
-      "detail": "הסגירה האחרונה 212.92 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "ticker": "BKNG",
+      "headline": "BKNG בשפל של רבעון",
+      "detail": "הסגירה האחרונה 144.64 היא הנמוכה ביותר מתוך 65 ימי מסחר ברבעון",
       "weight": 1.8,
-      "href": "/company/PLTR",
-      "at": "2026-12-31T08:45:33.963Z"
+      "href": "/company/BKNG",
+      "at": "2026-12-31T17:38:49.189Z"
     },
     {
       "kind": "range",
-      "ticker": "PANW",
-      "headline": "PANW בשיא של רבעון",
-      "detail": "הסגירה האחרונה 522.92 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "ticker": "UBER",
+      "headline": "UBER בשפל של רבעון",
+      "detail": "הסגירה האחרונה 57.58 היא הנמוכה ביותר מתוך 65 ימי מסחר ברבעון",
       "weight": 1.8,
-      "href": "/company/PANW",
-      "at": "2026-12-31T08:45:33.963Z"
+      "href": "/company/UBER",
+      "at": "2026-12-31T17:38:49.189Z"
     },
     {
       "kind": "range",
       "ticker": "EBAY",
       "headline": "EBAY בשפל של רבעון",
-      "detail": "הסגירה האחרונה 95.34 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 95.03 היא הנמוכה ביותר מתוך 65 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/EBAY",
-      "at": "2026-12-31T08:45:33.963Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "NOC",
-      "headline": "NOC בשיא של רבעון",
-      "detail": "הסגירה האחרונה 587.76 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/NOC",
-      "at": "2026-12-31T08:45:33.963Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "GD",
-      "headline": "GD בשיא של רבעון",
-      "detail": "הסגירה האחרונה 382.86 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/GD",
-      "at": "2026-12-31T08:45:33.963Z"
+      "at": "2026-12-31T17:38:49.189Z"
     }
   ]
 }
