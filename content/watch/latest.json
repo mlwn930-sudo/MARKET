@@ -1,33 +1,15 @@
 {
-  "builtAt": "2026-12-30T20:06:17.337Z",
+  "builtAt": "2026-12-31T01:03:45.905Z",
   "universe": 123,
   "priced": 123,
   "counts": {
-    "move": 1,
-    "opportunity": 2,
-    "range": 6,
+    "move": 0,
+    "opportunity": 0,
+    "range": 9,
     "event": 0,
-    "story": 9
+    "story": 7
   },
   "findings": [
-    {
-      "kind": "opportunity",
-      "ticker": "AMAT",
-      "headline": "AMAT עוברת 8 מתוך 10 המבחנים, ובשפל של רבעון",
-      "detail": "הסגירה 289.19 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 10 המבחנים",
-      "weight": 2.6,
-      "href": "/company/AMAT",
-      "at": "2026-12-30T20:06:17.337Z"
-    },
-    {
-      "kind": "opportunity",
-      "ticker": "EBAY",
-      "headline": "EBAY עוברת 8 מתוך 10 המבחנים, ובשפל של רבעון",
-      "detail": "הסגירה 95.38 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 10 המבחנים",
-      "weight": 2.6,
-      "href": "/company/EBAY",
-      "at": "2026-12-30T20:06:17.337Z"
-    },
     {
       "kind": "story",
       "ticker": "NVDA",
@@ -54,24 +36,6 @@
       "weight": 2.2,
       "href": "https://finnhub.io/api/news?id=bee3510d46a7037b3b8c837605ead221ed55235af89c7bae9b215896c865523f",
       "at": "2026-12-30T07:17:43.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "TSM",
-      "headline": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
-      "detail": "הנשיא טראמפ הצהיר שרוב השבבים מיוצרים בסין (טייוואן), והודיע שיאפשר לחוק הגבלות ייצוא שבבי בינה מלאכותית לסין להיכנס לתוקף ללא חתימתו. הכתבה דנה בסיכונים הכרוכים בפגיעה אפשרית בייצור השבבים ",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=defa140093ed58ff9caa9b78b2e5dcc44c82160548d366961d7c77c4e1c856f2",
-      "at": "2026-12-29T21:48:40.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "XOM",
-      "headline": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
-      "detail": "הודו הצטרפה למיזם הנפט של ונצואלה בהובלת ארצות הברית, הכולל הסכם היסטורי שנחתם ב-2 בספטמבר ומכסה 65 מיליארד חביות נפט מוכחות על פני 17 שדות למשך 100 שנים. העסקה מנוהלת על ידי חברת North Amer",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=73d6e20332e1f90778e2a09c3dc68758dc86aa1ef95e9e6b14417c0a28b67fca",
-      "at": "2026-12-29T23:00:00.000Z"
     },
     {
       "kind": "story",
@@ -110,67 +74,85 @@
       "at": "2026-12-30T14:10:36.000Z"
     },
     {
-      "kind": "move",
-      "ticker": "ABT",
-      "headline": "ABT זזה למעלה הרבה מעבר לרגיל שלה",
-      "detail": "3.65% ביום — פי 2.1 מסטיית התקן היומית שלה ברבעון האחרון",
-      "weight": 2.0669979121717956,
-      "href": "/company/ABT",
-      "at": "2026-12-30T20:06:17.337Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "AMAT",
-      "headline": "AMAT בשפל של רבעון",
-      "detail": "הסגירה האחרונה 289.19 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/AMAT",
-      "at": "2026-12-30T20:06:17.337Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "CRM",
-      "headline": "CRM בשפל של רבעון",
-      "detail": "הסגירה האחרונה 153.12 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/CRM",
-      "at": "2026-12-30T20:06:17.337Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "CDNS",
-      "headline": "CDNS בשפל של רבעון",
-      "detail": "הסגירה האחרונה 271.64 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/CDNS",
-      "at": "2026-12-30T20:06:17.337Z"
-    },
-    {
       "kind": "range",
       "ticker": "PLTR",
       "headline": "PLTR בשיא של רבעון",
-      "detail": "הסגירה האחרונה 210.10 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 212.92 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/PLTR",
-      "at": "2026-12-30T20:06:17.337Z"
+      "at": "2026-12-31T01:03:45.905Z"
     },
     {
       "kind": "range",
       "ticker": "PANW",
       "headline": "PANW בשיא של רבעון",
-      "detail": "הסגירה האחרונה 520.64 היא הגבוהה ביותר מתוך 64 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 522.92 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/PANW",
-      "at": "2026-12-30T20:06:17.337Z"
+      "at": "2026-12-31T01:03:45.905Z"
     },
     {
       "kind": "range",
-      "ticker": "EBAY",
-      "headline": "EBAY בשפל של רבעון",
-      "detail": "הסגירה האחרונה 95.38 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
+      "ticker": "AMZN",
+      "headline": "AMZN בשיא של רבעון",
+      "detail": "הסגירה האחרונה 271.84 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
       "weight": 1.8,
-      "href": "/company/EBAY",
-      "at": "2026-12-30T20:06:17.337Z"
+      "href": "/company/AMZN",
+      "at": "2026-12-31T01:03:45.905Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "TMO",
+      "headline": "TMO בשיא של רבעון",
+      "detail": "הסגירה האחרונה 724.79 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/TMO",
+      "at": "2026-12-31T01:03:45.905Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "DHR",
+      "headline": "DHR בשיא של רבעון",
+      "detail": "הסגירה האחרונה 237.23 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/DHR",
+      "at": "2026-12-31T01:03:45.905Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "V",
+      "headline": "V בשיא של רבעון",
+      "detail": "הסגירה האחרונה 443.11 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/V",
+      "at": "2026-12-31T01:03:45.905Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "MCD",
+      "headline": "MCD בשיא של רבעון",
+      "detail": "הסגירה האחרונה 288.72 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/MCD",
+      "at": "2026-12-31T01:03:45.905Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "VZ",
+      "headline": "VZ בשיא של רבעון",
+      "detail": "הסגירה האחרונה 51.23 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/VZ",
+      "at": "2026-12-31T01:03:45.905Z"
+    },
+    {
+      "kind": "range",
+      "ticker": "CMCSA",
+      "headline": "CMCSA בשיא של רבעון",
+      "detail": "הסגירה האחרונה 27.37 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "weight": 1.8,
+      "href": "/company/CMCSA",
+      "at": "2026-12-31T01:03:45.905Z"
     }
   ]
 }
