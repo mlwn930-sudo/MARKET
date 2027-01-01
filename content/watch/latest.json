@@ -1,15 +1,24 @@
 {
-  "builtAt": "2027-01-01T01:38:56.581Z",
+  "builtAt": "2027-01-01T09:01:05.483Z",
   "universe": 123,
   "priced": 123,
   "counts": {
-    "move": 1,
-    "opportunity": 2,
-    "range": 8,
+    "move": 0,
+    "opportunity": 3,
+    "range": 5,
     "event": 0,
-    "story": 7
+    "story": 4
   },
   "findings": [
+    {
+      "kind": "opportunity",
+      "ticker": "LRCX",
+      "headline": "LRCX עוברת 10 מתוך 10 המבחנים, ובשפל של רבעון",
+      "detail": "הסגירה 172.29 היא הנמוכה ביותר ברבעון, על חברה שעוברת 10 מתוך 10 המבחנים",
+      "weight": 2.6,
+      "href": "/company/LRCX",
+      "at": "2027-01-01T09:01:05.483Z"
+    },
     {
       "kind": "opportunity",
       "ticker": "AMAT",
@@ -17,7 +26,7 @@
       "detail": "הסגירה 286.24 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 10 המבחנים",
       "weight": 2.6,
       "href": "/company/AMAT",
-      "at": "2027-01-01T01:38:56.581Z"
+      "at": "2027-01-01T09:01:05.483Z"
     },
     {
       "kind": "opportunity",
@@ -26,34 +35,7 @@
       "detail": "הסגירה 95.55 היא הנמוכה ביותר ברבעון, על חברה שעוברת 8 מתוך 10 המבחנים",
       "weight": 2.6,
       "href": "/company/EBAY",
-      "at": "2027-01-01T01:38:56.581Z"
-    },
-    {
-      "kind": "move",
-      "ticker": "ABT",
-      "headline": "ABT זזה למעלה הרבה מעבר לרגיל שלה",
-      "detail": "4.17% ביום — פי 2.4 מסטיית התקן היומית שלה ברבעון האחרון",
-      "weight": 2.36426875985266,
-      "href": "/company/ABT",
-      "at": "2027-01-01T01:38:56.581Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "NVDA",
-      "headline": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-      "detail": "דיווחים מצביעים על כך ש-SpaceX צפויה לרכוש שבבים מ-Nvidia בשווי של כ-250 מיליארד דולר ב-2027, מה שהופך אותה ללקוחה הגדולה ביותר של החברה. בנוסף, החברות משתפות פעולה בפיתוח מערכת מרכזי נתונים",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=6a58ff03d32a44b8ebc68b39aad06f0f003f05f522fed4a073ac86e6e1b9aa32",
-      "at": "2027-01-01T00:05:01.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": "AVGO",
-      "headline": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
-      "detail": "חברת המחקר TrendForce מדווחת כי קונים של שבבי תקשורת מרכזיים למרכזי נתונים של בינה מלאכותית עשויים להמתין עד שנתיים, לסוף שנת 2028, בשל חוסר יכולתן של Broadcom ו-Marvell לעמוד בביקושים.",
-      "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=0ec1797b3316ef67bf2d79137047b0eef12a26fbd4152cb62c6db447e3f7b2cc",
-      "at": "2026-12-31T15:45:06.000Z"
+      "at": "2027-01-01T09:01:05.483Z"
     },
     {
       "kind": "story",
@@ -75,21 +57,12 @@
     },
     {
       "kind": "story",
-      "ticker": "NVDA",
-      "headline": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-      "detail": "מניית Nvidia סיימה את 2026 בירידה של 1.33% ל-134.85 דולר, על רקע לחץ מצד חקירת הברחת שבבים בסינגפור, ביטולי הזמנות, וחששות מצד הפדרל רזרב מפני נסיגה בהוצאות על בינה מלאכותית.",
+      "ticker": "FCX",
+      "headline": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+      "detail": "מדדי המניות המוצארים בארצות הברית ירדו ב-31 בדצמבר 2026, על רקע ציפיות להעלאות ריבית, מחירי נפט עולים בעקבות המתיחות באיראן, ומכסים על נחושת. מניות הנחושת זינקו לאחר שהבית הלבן אישר מכס של 1",
       "weight": 2.2,
-      "href": "https://finnhub.io/api/news?id=ff72043794762ca1ad8e43805f302bd917eac7c19bd5cad44e2dab291d6e0ca6",
-      "at": "2026-12-31T22:39:21.000Z"
-    },
-    {
-      "kind": "story",
-      "ticker": null,
-      "headline": "Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters",
-      "detail": "איראן דיווחה ששבע מכליות נפט עלו באש לאחר שפגעו במוקשים ימיים במצר הורמוז.",
-      "weight": 2.2,
-      "href": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
-      "at": "2026-12-31T07:22:21.000Z"
+      "href": "https://finnhub.io/api/news?id=de1677a90404157e0a6015b6962a2685b8baa86dbad28cd8e375cf96d0ff9677",
+      "at": "2026-12-31T17:39:25.000Z"
     },
     {
       "kind": "story",
@@ -102,75 +75,48 @@
     },
     {
       "kind": "range",
-      "ticker": "AMAT",
-      "headline": "AMAT בשפל של רבעון",
-      "detail": "הסגירה האחרונה 286.24 היא הנמוכה ביותר מתוך 63 ימי מסחר ברבעון",
+      "ticker": "LRCX",
+      "headline": "LRCX בשפל של רבעון",
+      "detail": "הסגירה האחרונה 172.29 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
-      "href": "/company/AMAT",
-      "at": "2027-01-01T01:38:56.581Z"
+      "href": "/company/LRCX",
+      "at": "2027-01-01T09:01:05.483Z"
     },
     {
       "kind": "range",
-      "ticker": "PLTR",
-      "headline": "PLTR בשיא של רבעון",
-      "detail": "הסגירה האחרונה 210.54 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
+      "ticker": "AMAT",
+      "headline": "AMAT בשפל של רבעון",
+      "detail": "הסגירה האחרונה 286.24 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
-      "href": "/company/PLTR",
-      "at": "2027-01-01T01:38:56.581Z"
+      "href": "/company/AMAT",
+      "at": "2027-01-01T09:01:05.483Z"
     },
     {
       "kind": "range",
       "ticker": "CRM",
       "headline": "CRM בשפל של רבעון",
-      "detail": "הסגירה האחרונה 152.53 היא הנמוכה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 152.53 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/CRM",
-      "at": "2027-01-01T01:38:56.581Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "PANW",
-      "headline": "PANW בשיא של רבעון",
-      "detail": "הסגירה האחרונה 514.17 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/PANW",
-      "at": "2027-01-01T01:38:56.581Z"
+      "at": "2027-01-01T09:01:05.483Z"
     },
     {
       "kind": "range",
       "ticker": "CDNS",
       "headline": "CDNS בשפל של רבעון",
-      "detail": "הסגירה האחרונה 268.19 היא הנמוכה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 268.19 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/CDNS",
-      "at": "2027-01-01T01:38:56.581Z"
+      "at": "2027-01-01T09:01:05.483Z"
     },
     {
       "kind": "range",
       "ticker": "EBAY",
       "headline": "EBAY בשפל של רבעון",
-      "detail": "הסגירה האחרונה 95.55 היא הנמוכה ביותר מתוך 63 ימי מסחר ברבעון",
+      "detail": "הסגירה האחרונה 95.55 היא הנמוכה ביותר מתוך 64 ימי מסחר ברבעון",
       "weight": 1.8,
       "href": "/company/EBAY",
-      "at": "2027-01-01T01:38:56.581Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "NOC",
-      "headline": "NOC בשיא של רבעון",
-      "detail": "הסגירה האחרונה 586.22 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/NOC",
-      "at": "2027-01-01T01:38:56.581Z"
-    },
-    {
-      "kind": "range",
-      "ticker": "GD",
-      "headline": "GD בשיא של רבעון",
-      "detail": "הסגירה האחרונה 380.81 היא הגבוהה ביותר מתוך 63 ימי מסחר ברבעון",
-      "weight": 1.8,
-      "href": "/company/GD",
-      "at": "2027-01-01T01:38:56.581Z"
+      "at": "2027-01-01T09:01:05.483Z"
     }
   ]
 }
